@@ -1,0 +1,18 @@
+[project]
+name = "proyecto-facturas"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.101.0",
+    "img2table>=2.0.0",
+    "numpy>=2.3.5",
+    "opencv-python>=4.13.0.92",
+    "pandas>=3.0.3",
+    "pillow>=12.2.0",
+    "pymupdf>=1.27.2.3",
+    "pytesseract>=0.3.13",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.2",
+]

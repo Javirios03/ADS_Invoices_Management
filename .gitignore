@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Big Files
+data/
+
+# Virtual environments and environment variables
+.venv
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

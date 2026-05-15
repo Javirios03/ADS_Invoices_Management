@@ -1,0 +1,2 @@
+1. In the root of the project there is a IPYNB (telebirr.ipynb). It contains logic for extracting information from PNGs. It's big but we only care about the code of the section Hybrid Approach: LLM as fallback for OCR (nothing from the Section Pure LLM-backed Approach). Refactor the current extraction logic into src/telebirr\_extractor/core.py, batch.py and notebook\_utils.py. Keep the notebook in the project root and update imports accordingly.
+
