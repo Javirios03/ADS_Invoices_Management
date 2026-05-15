@@ -8,6 +8,7 @@ wheels/
 
 # Big Files
 data/
+Solución Pablo/
 
 # Virtual environments and environment variables
 .venv
